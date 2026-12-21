@@ -10,7 +10,8 @@ A responsive, single-page personal portfolio built with **plain HTML, CSS and Ja
 
 🔗 **Live site:** [venkatalakshmi21.github.io/Portfolio](https://venkatalakshmi21.github.io/Portfolio/)
 
-![Portfolio preview](docs/preview.png)
+<img width="1756" height="709" alt="Screenshot 2026-12-20 075841" src="https://github.com/user-attachments/assets/63a25f5a-dc5d-4eac-a1ff-20d7354f5292" />
+
 
 ---
 
